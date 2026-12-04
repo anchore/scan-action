@@ -51,7 +51,7 @@
 		"husky": "^9.1.7",
 		"lint-staged": "^17.6.2",
 		"prettier": "^3.10.1",
-		"tar": "^7.5.24",
+		"tar": "^8.0.2",
 		"tslib": "^2.9.1"
 	},
 	"lint-staged": {
