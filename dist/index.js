@@ -66571,7 +66571,7 @@ import process5 from "node:process";
 import stream3 from "node:stream";
 
 // GrypeVersion.js
-var GRYPE_VERSION = "v0.122.1";
+var GRYPE_VERSION = "v0.124.0";
 
 // action.js
 var grypeVersion = getInput("grype-version") || GRYPE_VERSION;
