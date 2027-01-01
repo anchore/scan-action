@@ -44,7 +44,7 @@
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",
 		"@eslint/js": "^10.0.1",
-		"better-npm-audit": "^4.2.2",
+		"better-npm-audit": "^4.2.3",
 		"esbuild": "^0.28.2",
 		"eslint": "^10.17.0",
 		"globals": "^17.15.0",
