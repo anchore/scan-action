@@ -1,1 +1,1 @@
-export const GRYPE_VERSION = "v0.122.1";
+export const GRYPE_VERSION = "v0.124.0";
